@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | ModelKit Admin</title>
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+<div class="admin-layout">
+  
+<aside class="sidebar" data-admin-sidebar>
+  <div class="logo"><span>🤖</span> ModelKit Admin</div>
+  <nav class="nav-list">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="products.html">Quản lý mô hình</a>
+    <a href="orders.html">Quản lý đơn hàng</a>
+    <a href="customers.html">Quản lý khách hàng</a>
+    <a href="user-analysis.html">Phân tích User</a>
+    <a href="promotions.html">Khuyến mãi</a>
+    <a href="reports.html">Báo cáo</a>
+    <a href="../index.html">Về website</a>
+  </nav>
+</aside>
+
+  <main class="main">
+    <button class="btn btn-light mobile-admin-toggle" data-admin-toggle>☰ Menu</button>
+    <div class="topbar">
+      <h1>Dashboard</h1>
+      <div class="admin-user"><div class="avatar">A</div> Admin ModelKit</div>
+    </div>
+    
+<section class="stats-grid" id="dashboardStats"></section>
+<section class="panel">
+  <div class="panel-title"><h2>Đơn hàng mới nhất</h2><a class="btn btn-primary" href="orders.html">Xem tất cả</a></div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Mã đơn</th><th>Khách hàng</th><th>Tổng tiền</th><th>Trạng thái</th></tr></thead>
+      <tbody id="recentOrders"></tbody>
+    </table>
+  </div>
+</section>
+<section class="panel">
+  <div class="panel-title"><h2>Biểu đồ doanh thu mô phỏng</h2></div>
+  <div class="chart-placeholder">
+    <div class="bar" style="height:45%"></div>
+    <div class="bar" style="height:70%"></div>
+    <div class="bar" style="height:55%"></div>
+    <div class="bar" style="height:85%"></div>
+    <div class="bar" style="height:62%"></div>
+    <div class="bar" style="height:95%"></div>
+  </div>
+</section>
+
+  </main>
+</div>
+<script src="../js/data.js"></script>
+<script src="../js/admin.js"></script>
+</body>
+</html>

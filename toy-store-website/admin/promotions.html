@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý khuyến mãi | ModelKit Admin</title>
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+<div class="admin-layout">
+  
+<aside class="sidebar" data-admin-sidebar>
+  <div class="logo"><span>🤖</span> ModelKit Admin</div>
+  <nav class="nav-list">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="products.html">Quản lý mô hình</a>
+    <a href="orders.html">Quản lý đơn hàng</a>
+    <a href="customers.html">Quản lý khách hàng</a>
+    <a href="user-analysis.html">Phân tích User</a>
+    <a href="promotions.html">Khuyến mãi</a>
+    <a href="reports.html">Báo cáo</a>
+    <a href="../index.html">Về website</a>
+  </nav>
+</aside>
+
+  <main class="main">
+    <button class="btn btn-light mobile-admin-toggle" data-admin-toggle>☰ Menu</button>
+    <div class="topbar">
+      <h1>Quản lý khuyến mãi</h1>
+      <div class="admin-user"><div class="avatar">A</div> Admin ModelKit</div>
+    </div>
+    
+<section class="panel">
+  <div class="panel-title"><h2>Mã giảm giá</h2><button class="btn btn-primary" onclick="alert('Demo thêm mã giảm giá')">+ Thêm mã</button></div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Mã</th><th>Giá trị</th><th>Điều kiện</th><th>Trạng thái</th><th>Thao tác</th></tr></thead>
+      <tbody>
+        <tr><td><strong>TOY50</strong></td><td>50.000đ</td><td>Đơn từ 500.000đ</td><td><span class="status done">Đang chạy</span></td><td><button class="btn btn-light btn-small">Sửa</button></td></tr>
+        <tr><td><strong>FREESHIP</strong></td><td>Miễn phí ship</td><td>Đơn từ 300.000đ</td><td><span class="status done">Đang chạy</span></td><td><button class="btn btn-light btn-small">Sửa</button></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+  </main>
+</div>
+<script src="../js/data.js"></script>
+<script src="../js/admin.js"></script>
+</body>
+</html>

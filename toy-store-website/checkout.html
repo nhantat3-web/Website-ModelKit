@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thanh toán | ModelKit</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <a class="logo" href="index.html"><span class="icon">🤖</span> ModelKit</a>
+    <nav class="menu" data-menu>
+      <a href="index.html">Trang chủ</a>
+      <a href="products.html">Mô hình</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Liên hệ</a>
+      <a href="admin/admin-login.html">Đăng nhập Admin</a>
+    </nav>
+    <div class="nav-actions">
+      <input class="search-mini" data-search-mini placeholder="Tìm mô hình...">
+      <a class="cart-badge" href="cart.html">🛒 <span data-cart-count>0</span></a>
+      <a class="btn btn-light" href="login.html">Đăng nhập</a>
+      <button class="btn btn-light mobile-toggle" data-mobile-toggle>☰</button>
+    </div>
+  </div>
+</header>
+
+
+<section class="page-banner">
+  <div class="container">
+    <h1>Thanh toán</h1>
+    <p>Nhập thông tin giao hàng và xác nhận đơn hàng.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container checkout-grid">
+    <form class="form-card" id="checkoutForm">
+      <div class="order-success" id="orderSuccess">Đặt hàng thành công! Đơn hàng đã được lưu vào lịch sử của tài khoản hiện tại và hệ thống Admin.</div>
+      <h2>Thông tin người nhận</h2>
+      <div class="form-group"><label>Họ tên</label><input class="input" name="name" required></div>
+      <div class="form-row">
+        <div class="form-group"><label>Số điện thoại</label><input class="input" name="phone" required></div>
+        <div class="form-group"><label>Email</label><input class="input" name="email" type="email" required></div>
+      </div>
+      <div class="form-group"><label>Địa chỉ giao hàng</label><textarea class="input" name="address" rows="3" required></textarea></div>
+      <div class="form-group">
+        <label>Phương thức thanh toán</label>
+        <select name="payment" class="input">
+          <option value="COD">Thanh toán khi nhận hàng</option>
+          <option value="Chuyển khoản">Chuyển khoản</option>
+        </select>
+      </div>
+      <button class="btn btn-primary btn-block">Xác nhận đặt hàng</button>
+    </form>
+
+    <div class="cart-summary" style="margin:0; max-width:none">
+      <h2>Tóm tắt đơn hàng</h2>
+      <div id="checkoutSummary"></div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><span class="icon">🤖</span> ModelKit</div>
+        <p>Website bán đồ chơi lắp ráp mô hình với giao diện thân thiện, màu sắc vui tươi và thao tác đơn giản cho người dùng.</p>
+      </div>
+      <div>
+        <h3>Danh mục</h3>
+        <a href="products.html">Mô hình lắp ráp</a>
+        <a href="products.html">Robot / Mecha</a>
+        <a href="products.html">Xe / Robot biến hình</a>
+      </div>
+      <div>
+        <h3>Hỗ trợ</h3>
+        <a href="contact.html">Liên hệ</a>
+        <a href="orders.html">Theo dõi đơn hàng</a>
+        <a href="blog.html">Kinh nghiệm chọn mô hình</a>
+      </div>
+      <div>
+        <h3>Liên hệ</h3>
+        <a href="#">modelkit@example.com</a>
+        <a href="#">0900 000 000</a>
+        <a href="#">TP. Hồ Chí Minh</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 ModelKit. Project User Interface Design.</div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>

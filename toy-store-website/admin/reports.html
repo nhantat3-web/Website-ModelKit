@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Báo cáo thống kê | ModelKit Admin</title>
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+<div class="admin-layout">
+  
+<aside class="sidebar" data-admin-sidebar>
+  <div class="logo"><span>🤖</span> ModelKit Admin</div>
+  <nav class="nav-list">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="products.html">Quản lý mô hình</a>
+    <a href="orders.html">Quản lý đơn hàng</a>
+    <a href="customers.html">Quản lý khách hàng</a>
+    <a href="user-analysis.html">Phân tích User</a>
+    <a href="promotions.html">Khuyến mãi</a>
+    <a href="reports.html">Báo cáo</a>
+    <a href="../index.html">Về website</a>
+  </nav>
+</aside>
+
+  <main class="main">
+    <button class="btn btn-light mobile-admin-toggle" data-admin-toggle>☰ Menu</button>
+    <div class="topbar">
+      <h1>Báo cáo thống kê</h1>
+      <div class="admin-user"><div class="avatar">A</div> Admin ModelKit</div>
+    </div>
+    
+<section class="stats-grid" id="reportSummary"></section>
+<section class="panel">
+  <div class="panel-title"><h2>Doanh thu theo tháng</h2></div>
+  <div class="chart-placeholder">
+    <div class="bar" style="height:40%"></div>
+    <div class="bar" style="height:52%"></div>
+    <div class="bar" style="height:76%"></div>
+    <div class="bar" style="height:61%"></div>
+    <div class="bar" style="height:88%"></div>
+    <div class="bar" style="height:92%"></div>
+  </div>
+</section>
+<section class="panel">
+  <div class="panel-title"><h2>Mô hình bán chạy</h2></div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Mô hình</th><th>Danh mục</th><th>Doanh số mô phỏng</th></tr></thead>
+      <tbody>
+        <tr><td>🧩 Bộ xếp hình sáng tạo</td><td>Mô hình lắp ráp</td><td>45</td></tr>
+        <tr><td>🤖 Robot / Mecha thỏ hồng</td><td>Robot / Mecha</td><td>38</td></tr>
+        <tr><td>🚗 Xe / Robot biến hình địa hình</td><td>Xe / Robot biến hình</td><td>32</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+  </main>
+</div>
+<script src="../js/data.js"></script>
+<script src="../js/admin.js"></script>
+</body>
+</html>

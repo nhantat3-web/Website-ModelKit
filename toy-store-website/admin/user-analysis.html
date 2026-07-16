@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phân tích User | ModelKit Admin</title>
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+<div class="admin-layout">
+  <aside class="sidebar" data-admin-sidebar>
+    <div class="logo"><span>🤖</span> ModelKit Admin</div>
+    <nav class="nav-list">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="products.html">Quản lý mô hình</a>
+      <a href="orders.html">Quản lý đơn hàng</a>
+      <a href="customers.html">Quản lý khách hàng</a>
+      <a href="user-analysis.html" class="active">Phân tích User</a>
+      <a href="promotions.html">Khuyến mãi</a>
+      <a href="reports.html">Báo cáo</a>
+      <a href="../index.html">Về website</a>
+    </nav>
+  </aside>
+
+  <main class="main">
+    <button class="btn btn-light mobile-admin-toggle" data-admin-toggle>☰ Menu</button>
+    <div class="topbar">
+      <div>
+        <h1>Phân tích hành vi khách hàng</h1>
+        <p class="topbar-subtitle">Thu thập dữ liệu tìm kiếm, lọc danh mục và lượt bấm xem sản phẩm trên website.</p>
+      </div>
+      <div class="admin-user"><div class="avatar">A</div> Admin ModelKit</div>
+    </div>
+
+    <section class="stats-grid" id="analyticsStats"></section>
+
+    <section class="panel">
+      <div class="panel-title">
+        <div>
+          <h2>Bảng điều khiển phân tích User</h2>
+          <p class="panel-desc">Dữ liệu được lưu bằng localStorage để mô phỏng chức năng phân tích hành vi khách hàng.</p>
+        </div>
+        <div class="actions">
+          <button class="btn btn-success" id="seedAnalyticsBtn">Tạo dữ liệu mẫu</button>
+          <button class="btn btn-danger" id="clearAnalyticsBtn">Xóa dữ liệu phân tích</button>
+        </div>
+      </div>
+      <div class="analytics-note">
+        <strong>Cách thu thập:</strong> Khi khách tìm kiếm sản phẩm, lọc danh mục hoặc bấm xem chi tiết sản phẩm, hệ thống sẽ tự lưu dữ liệu vào báo cáo này.
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-title"><h2>Biểu đồ từ khóa tìm kiếm nhiều nhất</h2></div>
+      <div class="analytics-chart" id="searchChart"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-title"><h2>Biểu đồ sản phẩm được xem nhiều nhất</h2></div>
+      <div class="analytics-chart" id="productChart"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-title"><h2>Biểu đồ danh mục được lọc nhiều nhất</h2></div>
+      <div class="analytics-chart" id="categoryChart"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-title"><h2>Bảng báo cáo từ khóa tìm kiếm</h2></div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>STT</th>
+              <th>Từ khóa</th>
+              <th>Số lượt tìm</th>
+              <th>Lần tìm gần nhất</th>
+            </tr>
+          </thead>
+          <tbody id="searchReportBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-title"><h2>Bảng báo cáo sản phẩm được xem</h2></div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>STT</th>
+              <th>Ảnh</th>
+              <th>Sản phẩm</th>
+              <th>Danh mục</th>
+              <th>Giá</th>
+              <th>Lượt xem</th>
+              <th>Lần xem gần nhất</th>
+            </tr>
+          </thead>
+          <tbody id="productViewReportBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-title"><h2>Nhật ký hành vi gần đây</h2></div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Thời gian</th>
+              <th>Hành vi</th>
+              <th>Nội dung</th>
+            </tr>
+          </thead>
+          <tbody id="recentBehaviorBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="../js/data.js"></script>
+<script src="../js/admin.js"></script>
+</body>
+</html>

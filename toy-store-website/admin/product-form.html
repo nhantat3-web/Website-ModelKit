@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thêm / Sửa mô hình | ModelKit Admin</title>
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+<div class="admin-layout">
+  
+<aside class="sidebar" data-admin-sidebar>
+  <div class="logo"><span>🤖</span> ModelKit Admin</div>
+  <nav class="nav-list">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="products.html">Quản lý mô hình</a>
+    <a href="orders.html">Quản lý đơn hàng</a>
+    <a href="customers.html">Quản lý khách hàng</a>
+    <a href="user-analysis.html">Phân tích User</a>
+    <a href="promotions.html">Khuyến mãi</a>
+    <a href="reports.html">Báo cáo</a>
+    <a href="../index.html">Về website</a>
+  </nav>
+</aside>
+
+  <main class="main">
+    <button class="btn btn-light mobile-admin-toggle" data-admin-toggle>☰ Menu</button>
+    <div class="topbar">
+      <h1>Thêm / Sửa mô hình</h1>
+      <div class="admin-user"><div class="avatar">A</div> Admin ModelKit</div>
+    </div>
+    
+<section class="panel">
+  <div class="panel-title"><h2 id="formTitle">Thêm mô hình</h2></div>
+  <form id="productForm">
+    <div class="form-grid">
+      <div class="form-group"><label>Tên mô hình</label><input class="input" name="name" required></div>
+      
+      <div class="form-group"><label>Danh mục</label>
+        <select class="input" name="category" required>
+          <option>Robot / Mecha</option>
+          <option>Transformer</option>
+          <option>Xe cơ khí</option>
+          <option>Phụ kiện</option>
+        </select>
+      </div>
+      <div class="form-group"><label>Độ tuổi / cấp độ phù hợp</label><input class="input" name="age" placeholder="12+ hoặc 14+" required></div>
+      <div class="form-group"><label>Thương hiệu</label><input class="input" name="brand" required></div>
+      <div class="form-group"><label>Giá</label><input class="input" name="price" type="number" required></div>
+      <div class="form-group"><label>Tồn kho</label><input class="input" name="stock" type="number" required></div>
+      <div class="form-group"><label>Đường dẫn ảnh</label><input class="input" name="image" placeholder="assets/images/model-01.jpg"></div>
+      <div class="form-group"><label>Đánh giá</label><input class="input" name="rating" type="number" step="0.1" placeholder="4.5"></div>
+    </div>
+    <div class="form-group"><label>Mô tả mô hình</label><textarea class="input" name="desc" rows="4" required></textarea></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <button class="btn btn-primary">Lưu mô hình</button>
+      <a class="btn btn-light" href="products.html">Hủy</a>
+    </div>
+  </form>
+</section>
+
+  </main>
+</div>
+<script src="../js/data.js"></script>
+<script src="../js/admin.js"></script>
+</body>
+</html>

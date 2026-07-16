@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mô hình | ModelKit</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <a class="logo" href="index.html"><span class="icon">🤖</span> ModelKit</a>
+    <nav class="menu" data-menu>
+      <a href="index.html">Trang chủ</a>
+      <a href="products.html">Mô hình</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Liên hệ</a>
+      <a href="admin/admin-login.html">Đăng nhập Admin</a>
+    </nav>
+    <div class="nav-actions">
+      <input class="search-mini" data-search-mini placeholder="Tìm mô hình...">
+      <a class="cart-badge" href="cart.html">🛒 <span data-cart-count>0</span></a>
+      <a class="btn btn-light" href="login.html">Đăng nhập</a>
+      <button class="btn btn-light mobile-toggle" data-mobile-toggle>☰</button>
+    </div>
+  </div>
+</header>
+
+
+<section class="page-banner">
+  <div class="container">
+    <h1>Mô hình đồ chơi</h1>
+    <p>Tìm kiếm và lọc mô hình theo dòng mô hình, độ tuổi, giá tiền.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container shop-layout">
+    <aside class="sidebar">
+      <h2>Bộ lọc</h2>
+      <div class="filter-group">
+        <label>Tìm kiếm</label>
+        <input class="input" id="searchInput" placeholder="Tên mô hình...">
+      </div>
+      <div class="filter-group">
+        <label>Danh mục</label>
+        <select id="categoryFilter"></select>
+      </div>
+      <div class="filter-group">
+        <label>Độ tuổi</label>
+        <select id="ageFilter">
+          <option value="">Tất cả độ tuổi</option>
+          <option value="8+">8+</option>
+          <option value="12+">12+</option>
+          <option value="14+">14+</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label>Khoảng giá</label>
+        <select id="priceFilter">
+          <option value="">Tất cả giá</option>
+          <option value="under150">Dưới 500.000đ</option>
+          <option value="150to300">500.000đ - 1.000.000đ</option>
+          <option value="over300">Trên 1.000.000đ</option>
+        </select>
+      </div>
+      <button class="btn btn-light btn-block" id="resetFilters">Xóa bộ lọc</button>
+    </aside>
+
+    <main>
+      <div class="product-toolbar">
+        <strong id="productCount">Hiển thị mô hình</strong>
+        <select id="sortFilter" class="input">
+          <option value="default">Sắp xếp mặc định</option>
+          <option value="priceAsc">Giá tăng dần</option>
+          <option value="priceDesc">Giá giảm dần</option>
+          <option value="ratingDesc">Đánh giá cao nhất</option>
+        </select>
+      </div>
+      <div class="product-grid" id="productList"></div>
+    </main>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><span class="icon">🤖</span> ModelKit</div>
+        <p>Website bán đồ chơi lắp ráp mô hình với giao diện thân thiện, màu sắc vui tươi và thao tác đơn giản cho người dùng.</p>
+      </div>
+      <div>
+        <h3>Danh mục</h3>
+        <a href="products.html">Mô hình lắp ráp</a>
+        <a href="products.html">Robot / Mecha</a>
+        <a href="products.html">Xe / Robot biến hình</a>
+      </div>
+      <div>
+        <h3>Hỗ trợ</h3>
+        <a href="contact.html">Liên hệ</a>
+        <a href="orders.html">Theo dõi đơn hàng</a>
+        <a href="blog.html">Kinh nghiệm chọn mô hình</a>
+      </div>
+      <div>
+        <h3>Liên hệ</h3>
+        <a href="#">modelkit@example.com</a>
+        <a href="#">0900 000 000</a>
+        <a href="#">TP. Hồ Chí Minh</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 ModelKit. Project User Interface Design.</div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/products.js"></script>
+</body>
+</html>

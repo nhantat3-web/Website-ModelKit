@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký | ModelKit</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <a class="logo" href="index.html"><span class="icon">🤖</span> ModelKit</a>
+    <nav class="menu" data-menu>
+      <a href="index.html">Trang chủ</a>
+      <a href="products.html">Mô hình</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Liên hệ</a>
+      <a href="admin/admin-login.html">Đăng nhập Admin</a>
+    </nav>
+    <div class="nav-actions">
+      <input class="search-mini" data-search-mini placeholder="Tìm mô hình...">
+      <a class="cart-badge" href="cart.html">🛒 <span data-cart-count>0</span></a>
+      <a class="btn btn-light" href="login.html">Đăng nhập</a>
+      <button class="btn btn-light mobile-toggle" data-mobile-toggle>☰</button>
+    </div>
+  </div>
+</header>
+
+
+<section class="section">
+  <div class="container">
+    <form class="form-card" id="registerForm">
+      <h1 class="text-center">Đăng ký tài khoản</h1>
+      <p class="section-subtitle">Tạo tài khoản ModelKit để mua hàng nhanh hơn. Hệ thống sẽ lưu lại các tài khoản khách hàng đã đăng ký.</p>
+      <div class="form-group"><label>Họ tên</label><input class="input" name="name" required></div>
+      <div class="form-group"><label>Email</label><input class="input" type="email" name="email" required></div>
+      <div class="form-group"><label>Số điện thoại</label><input class="input" name="phone" required></div>
+      <div class="form-group"><label>Mật khẩu</label><input class="input" type="password" name="password" required></div>
+      <div class="form-group"><label>Xác nhận mật khẩu</label><input class="input" type="password" name="confirmPassword" required></div>
+      <div class="form-note">Hiện đang lưu <strong id="accountCount">0</strong> tài khoản khách hàng đã đăng ký.</div>
+      <button class="btn btn-primary btn-block">Đăng ký</button>
+    </form>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><span class="icon">🤖</span> ModelKit</div>
+        <p>Website bán đồ chơi lắp ráp mô hình với giao diện thân thiện, màu sắc vui tươi và thao tác đơn giản cho người dùng.</p>
+      </div>
+      <div>
+        <h3>Danh mục</h3>
+        <a href="products.html">Mô hình lắp ráp</a>
+        <a href="products.html">Robot / Mecha</a>
+        <a href="products.html">Xe / Robot biến hình</a>
+      </div>
+      <div>
+        <h3>Hỗ trợ</h3>
+        <a href="contact.html">Liên hệ</a>
+        <a href="orders.html">Theo dõi đơn hàng</a>
+        <a href="blog.html">Kinh nghiệm chọn mô hình</a>
+      </div>
+      <div>
+        <h3>Liên hệ</h3>
+        <a href="#">modelkit@example.com</a>
+        <a href="#">0900 000 000</a>
+        <a href="#">TP. Hồ Chí Minh</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 ModelKit. Project User Interface Design.</div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/account.js"></script>
+</body>
+</html>
